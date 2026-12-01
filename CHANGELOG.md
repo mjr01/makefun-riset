@@ -3,7 +3,7 @@
 ## Phase 1.5 — Independent Research Audit (2026-12-01)
 
 - **Baseline commit:** `b96f8c50ffece953394bb26f1f82b725599c21bb` ("Add Make.fun Phase 1 research (11 docs)", branch `main`, 2026-12-01T13:29:16Z)
-- **New commit:** *to be filled on publication*
+- **New commit:** `cf077faced7321f70e1c5853a01d1418c35338a2` (Phase 1.5 publication, branch `main`; the ten old root files were then moved to the archive in follow-up commits ending `393bd46af60e11f801747d690ac7a94b3971e17e`)
 - **Research date:** 2026-12-01
 - **Verdict:** CONDITIONAL PASS — READY AFTER SPECIFIED CORRECTIONS (see `00-executive-summary/PHASE-1.5-VERDICT.md`, conditions C1–C5)
 
